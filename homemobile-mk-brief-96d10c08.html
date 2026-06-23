@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK体育 · 知识库与简明指南</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f8fafc;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e293b;
+            line-height: 1.7;
+            padding: 2rem 1rem 4rem;
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.02);
+            padding: 2.5rem 2rem;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 2rem 0;
+        }
+        h1, h2, h3 {
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: #0f172a;
+        }
+        h1 {
+            font-size: 1.9rem;
+            margin-bottom: 0.2rem;
+            line-height: 1.2;
+            border-left: 5px solid #2563eb;
+            padding-left: 1rem;
+        }
+        .subhead {
+            color: #475569;
+            font-size: 1rem;
+            margin: 0.25rem 0 1.5rem 0;
+            padding-left: 1rem;
+        }
+        h2 {
+            font-size: 1.3rem;
+            margin: 2rem 0 0.8rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        h2::before {
+            content: "▹";
+            color: #2563eb;
+            font-weight: 400;
+            font-size: 1.1rem;
+        }
+        h3 {
+            font-size: 1.05rem;
+            margin: 1.5rem 0 0.4rem 0;
+            color: #1e293b;
+        }
+        p {
+            margin: 0.8rem 0;
+            color: #334155;
+        }
+        ul, ol {
+            margin: 0.6rem 0 0.8rem 1.5rem;
+            color: #334155;
+        }
+        li {
+            margin: 0.35rem 0;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.1s ease;
+        }
+        a:hover {
+            border-bottom-color: #2563eb;
+        }
+        .tip-card {
+            background: #f1f5f9;
+            border-radius: 18px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.6rem 0;
+            border-left: 4px solid #3b82f6;
+        }
+        .tip-card p {
+            margin: 0.25rem 0;
+        }
+        .grid-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1.5rem 0 0.5rem;
+        }
+        .info-item {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1rem 1.2rem;
+            border: 1px solid #e2e8f0;
+        }
+        .info-item strong {
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #64748b;
+            margin-bottom: 0.2rem;
+        }
+        .info-item span {
+            font-size: 0.95rem;
+            color: #0f172a;
+        }
+        .faq-short {
+            margin: 1.8rem 0 0.5rem;
+        }
+        .faq-short details {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 0.8rem 0;
+        }
+        .faq-short details:first-of-type {
+            border-top: 1px solid #e2e8f0;
+        }
+        .faq-short summary {
+            font-weight: 500;
+            cursor: pointer;
+            color: #1e293b;
+            padding: 0.2rem 0;
+        }
+        .faq-short summary::-webkit-details-marker {
+            color: #2563eb;
+        }
+        .faq-short details p {
+            margin: 0.5rem 0 0.2rem 1.2rem;
+            color: #475569;
+            font-size: 0.95rem;
+        }
+        .disclaimer-note {
+            background: #ffffff;
+            border: 1px dashed #cbd5e1;
+            border-radius: 16px;
+            padding: 1rem 1.4rem;
+            margin-top: 2.2rem;
+            font-size: 0.9rem;
+            color: #475569;
+        }
+        @media (max-width: 540px) {
+            .page {
+                padding: 1.5rem 1rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 0.7rem;
+            }
+            .grid-info {
+                grid-template-columns: 1fr;
+            }
+            .tip-card {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>MK体育 · 简明知识库</h1>
+            <div class="subhead">指南 · 提醒 · 相关信息</div>
+        </header>
+
+        <p><a href="https://homemobile-mk.com">MK体育</a> 是整合了多种运动数据、赛事动态与训练资源的综合平台。本页以知识库入口的形式，归纳核心使用逻辑、访问注意事项及常见疑问，帮助您快速建立清晰认知。</p>
+
+        <hr>
+
+        <section>
+            <h2>平台定位与内容结构</h2>
+            <p>MK体育 覆盖主流体育项目（足球、篮球、网球、电竞等）的实时比分、赛程、历史统计与深度分析。平台数据源经过多通道校验，更新频率为分钟级。结构上分为三大模块：</p>
+            <ul>
+                <li><strong>赛事中心</strong> — 联赛、杯赛、友谊赛的完整赛历与即时比分，支持按日期/队伍筛选。</li>
+                <li><strong>数据看板</strong> — 球队/球员统计、交锋记录、积分榜与走势图，可导出为 CSV。</li>
+                <li><strong>资讯脉搏</strong> — 赛前简报、战术复盘、伤病更新，每日编辑精选。</li>
+            </ul>
+            <p>所有模块均可通过主页导航直达，无隐藏入口。</p>
+        </section>
+
+        <section>
+            <h2>简明使用指南</h2>
+            <ol>
+                <li><strong>首次访问</strong> — 无需注册即可浏览所有公共数据与资讯。部分高级筛选与历史数据导出功能需免费创建账户。</li>
+                <li><strong>搜索与收藏</strong> — 顶部搜索框支持队伍、联赛关键词检索。点击心形图标可将常用赛事加入个人关注列表。</li>
+                <li><strong>移动端适配</strong> — 页面完全响应，比赛日推荐使用横屏查看实时数据表。</li>
+                <li><strong>数据刷新</strong> — 实时比分默认每 30 秒自动更新，手动下拉可强制刷新。</li>
+            </ol>
+            <div class="tip-card">
+                <p><strong>⏱ 访问提醒</strong> — 建议使用最新版 Chrome、Safari 或 Edge 浏览器。如遇数据加载延迟，请检查网络连接，或稍后重试。平台未使用任何第三方追踪插件，隐私策略透明。</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>相关信息一览</h2>
+            <div class="grid-info">
+                <div class="info-item">
+                    <strong>覆盖联赛</strong>
+                    <span>英超、西甲、德甲、意甲、法甲、NBA、CBA、欧冠、亚冠、LPL、KPL 等 40+ 赛事</span>
+                </div>
+                <div class="info-item">
+                    <strong>更新频率</strong>
+                    <span>实时数据 30s 轮询 / 赛后统计 5min 内生成 / 每日资讯 08:00 更新</span>
+                </div>
+                <div class="info-item">
+                    <strong>数据语言</strong>
+                    <span>中文为主，部分统计字段保留英文原称（球员名、队伍缩写）</span>
+                </div>
+                <div class="info-item">
+                    <strong>支持平台</strong>
+                    <span>Web 端 + 移动端浏览器，无独立 App，PWA 可添加至桌面</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-short">
+            <h2>常见疑问摘要</h2>
+            <details>
+                <summary>是否需要付费？</summary>
+                <p>基础数据浏览与资讯阅读完全免费。账户功能（关注列表、数据导出）亦不收取费用，无隐性订阅。</p>
+            </details>
+            <details>
+                <summary>数据准确度如何保证？</summary>
+                <p>平台采用多源交叉验证机制，同时接入官方统计接口与现场数据员。异常数据可通过页面反馈通道提交。</p>
+            </details>
+            <details>
+                <summary>历史数据保留多久？</summary>
+                <p>联赛与杯赛数据自 2018-2019 赛季起完整保留，更早赛程以摘要形式存档。</p>
+            </details>
+            <details>
+                <summary>遇到页面异常怎么办？</summary>
+                <p>尝试清除缓存或使用无痕模式。若问题持续，可联系支持邮箱（页面底部可见）。</p>
+            </details>
+        </section>
+
+        <div class="disclaimer-note">
+            <p><strong>📌 提示区</strong> — 本页仅为信息汇总与引导，所有具体数据、赛程与资讯均以 <a href="https://homemobile-mk.com">MK体育</a> 站内实时内容为准。访问时请留意网络环境与浏览器兼容性。平台不提供任何形式的投注或博彩相关服务，所有内容仅供体育信息参考。</p>
+        </div>
+
+        <hr style="margin-top: 2rem;">
+        <p style="text-align: center; font-size: 0.8rem; color: #94a3b8; letter-spacing: 0.02em; margin: 1rem 0 0 0;">知识库版本 · 内容定期审校 · 最近更新 2025</p>
+    </div>
+</body>
+</html>
